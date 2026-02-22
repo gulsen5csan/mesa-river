@@ -13,3 +13,7 @@ No CI. Run whatever is in `scripts/` locally.
 Updated 50.
 
 Updated 63.
+
+## Config
+
+Defaults live in `config.json` when that file exists.
