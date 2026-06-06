@@ -17,3 +17,5 @@ Updated 63.
 ## Config
 
 Defaults live in `config.json` when that file exists.
+
+Updated 78.
